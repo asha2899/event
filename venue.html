@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>One Even - Venue</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!--  NAVBAR  -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white mb-0 ">
+        <div class="container">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#"><img src="images/logo.png" alt="logo"> </a>
+
+            <!-- Toggle button (mobile) -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="mainNavbar" style="margin-left: 40px;">
+                <ul class="navbar-nav mx-auto mb-lg-0 gap-lg-5">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="venue.html">Venue</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="suppliers.html">Suppliers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="media.html">Media</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fw-bold" href="signup.html">Sign Up</a>
+                    </li>
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <!--  VENUE BANNER  -->
+    <section class="hero" id="venuehero">
+        <div class="container" style="margin-top: 150px;">
+            <h1>Your Wedding, Your Way</h1>
+
+            <div class="search-box shadow">
+                <div class="row g-2">
+
+                    <!-- CATEGORY -->
+                    <div class="col-md-4">
+                        <div class="dropdown">
+                            <button class="form-control dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                Select Category
+                            </button>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Decorators</a></li>
+                                <li><a class="dropdown-item" href="#">Venue Planners</a></li>
+                                <li><a class="dropdown-item" href="#">Choreographers</a></li>
+                                <li><a class="dropdown-item" href="#">Makeup Artist</a></li>
+                                <li><a class="dropdown-item" href="#">Bar Services</a></li>
+                                <li><a class="dropdown-item" href="#">Designers</a></li>
+                                <li><a class="dropdown-item" href="#">Celebrant</a></li>
+                                <li><a class="dropdown-item" href="#">Honeymoon</a></li>
+                                <li><a class="dropdown-item" href="#">Photographer</a></li>
+                                <li><a class="dropdown-item" href="#">Videographer</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- LOCATION -->
+                    <div class="col-md-4">
+                        <div class="dropdown">
+                            <button class="form-control dropdown-toggle" type="button" data-bs-toggle="dropdown">
+                                Select Location
+                            </button>
+
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Chennai</a></li>
+                                <li><a class="dropdown-item" href="#">Mumbai</a></li>
+                                <li><a class="dropdown-item" href="#">Madurai</a></li>
+                                <li><a class="dropdown-item" href="#">Delhi</a></li>
+                                <li><a class="dropdown-item" href="#">Dubai</a></li>
+                                <li><a class="dropdown-item" href="#">Kanniyakumari</a></li>
+                                <li><a class="dropdown-item" href="#">Tirunelveli</a></li>
+                                <li><a class="dropdown-item" href="#">Bangalore</a></li>
+                                <li><a class="dropdown-item" href="#">Tiruvananthapuram</a></li>
+                                <li><a class="dropdown-item" href="#">Kochi</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- SEARCH -->
+                    <div class="col-md-4 d-grid">
+                        <button class="btn btn-search">Search</button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  VENUE SEARCH SECTION  -->
+    <div class="container">
+        <div class="searchv-box">
+            <div class="row g-3 align-items-center">
+
+                <div class="col-lg col-md-6">
+                    <select class="form-select searchv-select">
+                        <option selected>No. of Guests</option>
+                        <option>100 and above</option>
+                        <option>500 and above</option>
+                        <option>1000 and above</option>
+                        <option>1500 and above</option>
+                    </select>
+                </div>
+
+                <div class="col-lg col-md-6">
+                    <select class="form-select searchv-select">
+                        <option selected>Venue Type</option>
+                        <option>House of Worship</option>
+                        <option>Parks</option>
+                        <option>Farmhouses</option>
+                        <option>Hotels</option>
+                        <option>Country Club</option>
+                        <option>Clubs</option>
+                        <option>Barns</option>
+                        <option>Restaurants</option>
+                    </select>
+                </div>
+
+                <div class="col-lg col-md-6">
+                    <select class="form-select searchv-select">
+                        <option selected>Space Preference</option>
+                        <option>Indoor</option>
+                        <option>Outdoor</option>
+                        <option>Lawn</option>
+                    </select>
+                </div>
+
+                <div class="col-lg col-md-6">
+                    <select class="form-select searchv-select">
+                        <option selected>Rating</option>
+                        <option>5 ⭐ Rating</option>
+                        <option>4 ⭐ Rating</option>
+                        <option>3 ⭐ Rating</option>
+                        <option>2 ⭐ Rating</option>
+                        <option>1 ⭐ Rating</option>
+                    </select>
+                </div>
+
+                <div class="col-lg-auto col-md-12 d-grid">
+                    <button class="btn searchv-btn px-5">
+                        Search
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--  WEDDING VENUE  -->
+    <div class="container py-5">
+
+        <!-- Header -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h5 class="fw-bold">Wedding Venues</h5>
+            <a href="#" class="text-muted text-decoration-none">View All (22)</a>
+        </div>
+
+        <!-- Grid -->
+        <div class="row g-4">
+
+            <!-- CARD 1 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1529694157871-95b56f0f4a5b" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">ASD Venue, Chennai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">CVV Venue, Chennai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">KLM Venue, Chennai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 4 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1523528283115-9bf9b1699245" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">EC Resort, Kanyakumari</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">FGT Resort, Madurai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">LO Resort, Madurai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 7 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">REM Resort, Mumbai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 8 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1510070009289-b5bc34383727" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">VBG Resort, Mumbai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!-- CARD 9 -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">MNB Resort, Dubai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!--  CARD 10  -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">LOE Resort, Dubai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!--  CARD 11  -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">SIM Resort, Dubai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+            <!--  CARD 12  -->
+            <div class="col-lg-4 col-md-6">
+                <div class="venue-card">
+                    <div class="venue-img">
+                        <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5" alt="">
+                        <a href="#" class="explore-btn">Explore</a>
+                    </div>
+                    <h6 class="mt-2 mb-1">SSF Resort, Dubai</h6>
+                    <div class="rating">★★★★★ 5 (22)</div>
+                    <div class="guests">Upto 500 Guests</div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- VENUE DREAM SECTION  -->
+    <div class="container my-5">
+        <div class="dream-box">
+            <div class="row align-items-center">
+
+                <!-- Image Section -->
+                <div class="col-md-4 mb-3 mb-md-0">
+                    <img src="images/venue dream.png" alt="Wedding" class="dream-img">
+                </div>
+
+                <!-- Content Section -->
+                <div class="col-md-8" style="padding-left: 30px;">
+                    <h2 class="fw-bold mb-3">Yours Dreams, Our Dreams...</h2>
+                    <p style="font-size: 30px; word-spacing: 4px; text-align: left;">
+                        We love to hear from our precious users.
+                        For any feedback or queries simply write in to
+                    </p>
+
+                    <div class="mt-4">
+                        <button class="view-btn">View</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!--  FOOTER  -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+
+                <!-- Logo & Social -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <div class="logo">
+                        <img src="images/footer logo.png" alt="logo">
+                    </div>
+                    <p class="fw-semibold" style="text-align: center;">Social Media</p>
+                    <div class="social-icons" style="text-align: center;">
+                        <i class="fab fa-facebook-f"></i>
+                        <i class="fab fa-twitter"></i>
+                        <i class="fab fa-linkedin-in"></i>
+                        <i class="fab fa-instagram"></i>
+                    </div>
+                </div>
+
+                <!-- Venues -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Venues</h6>
+                    <a href="#">Chennai</a>
+                    <a href="#">Mumbai</a>
+                    <a href="#">Dubai</a>
+                    <a href="#">Delhi</a>
+                    <a href="#">Madurai</a>
+                    <a href="#">Kanniyakumari</a>
+                </div>
+
+                <!-- Suppliers -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Suppliers</h6>
+                    <a href="#">Photographers</a>
+                    <a href="#">Decorators</a>
+                    <a href="#">Venues Planner</a>
+                    <a href="#">Choreographers</a>
+                    <a href="#">Designers</a>
+                    <a href="#">Makeup Artists</a>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6>Quick Links</h6>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Contact Us</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+                <!-- Newsletter -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6>Newsletter</h6>
+                    <p class="mb-2">Subscribe To Get Latest Media Updates</p>
+                    <button class="live-chat-btn">Live Chat</button>
+                </div>
+
+            </div>
+
+            <!-- Bottom -->
+            <div class="footer-bottom">
+                Made with love by <a href="#" class="fw-semibold text-decoration-underline">thecreation.design</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
